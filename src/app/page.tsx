@@ -105,23 +105,23 @@ export default function LandingPage() {
           features={[
             {
               id: 1,
-              title: "Store Setup & Launch",              description: "Complete ecommerce store creation from design to launch. We handle everything so you can focus on growing your business.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/fashion-sale-landing-page_23-2148577612.jpg", imageAlt: "ecommerce store setup shopify design" },
-              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-vector/fashion-sale-landing-page_23-2148577612.jpg", imageAlt: "ecommerce store setup shopify design" }
+              title: "Store Setup & Launch",              description: "Complete ecommerce store creation from design to launch. We handle everything so you can focus on growing your business.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-vector/fashion-sale-landing-page_23-2148577612.jpg?_wi=1", imageAlt: "ecommerce store setup shopify design" },
+              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-vector/fashion-sale-landing-page_23-2148577612.jpg?_wi=2", imageAlt: "ecommerce store setup shopify design" }
             },
             {
               id: 2,
-              title: "Mentorship & Coaching",              description: "Step-by-step guidance with experienced mentors. One-on-one support to help beginners build successful stores with confidence.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/pregnant-recruiter-reviewing-cv-resume_482257-120975.jpg", imageAlt: "business mentor coaching entrepreneur success" },
-              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/pregnant-recruiter-reviewing-cv-resume_482257-120975.jpg", imageAlt: "business mentor coaching entrepreneur success" }
+              title: "Mentorship & Coaching",              description: "Step-by-step guidance with experienced mentors. One-on-one support to help beginners build successful stores with confidence.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/pregnant-recruiter-reviewing-cv-resume_482257-120975.jpg?_wi=1", imageAlt: "business mentor coaching entrepreneur success" },
+              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/pregnant-recruiter-reviewing-cv-resume_482257-120975.jpg?_wi=2", imageAlt: "business mentor coaching entrepreneur success" }
             },
             {
               id: 3,
-              title: "Winning Product Research",              description: "Data-driven strategies to find profitable products. We teach you the frameworks successful entrepreneurs use to identify winners.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/data-information-analytics-perfomance-concept_53876-167154.jpg", imageAlt: "market research data analysis business intelligence" },
-              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/data-information-analytics-perfomance-concept_53876-167154.jpg", imageAlt: "market research data analysis business intelligence" }
+              title: "Winning Product Research",              description: "Data-driven strategies to find profitable products. We teach you the frameworks successful entrepreneurs use to identify winners.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/data-information-analytics-perfomance-concept_53876-167154.jpg?_wi=1", imageAlt: "market research data analysis business intelligence" },
+              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/data-information-analytics-perfomance-concept_53876-167154.jpg?_wi=2", imageAlt: "market research data analysis business intelligence" }
             },
             {
               id: 4,
-              title: "Marketing & Scaling",              description: "Advanced marketing techniques to grow revenue and automate sales. Learn proven tactics used by top-performing stores.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/woman-secretary-office-pushes-trolley-filled-with-paperwork_482257-130645.jpg", imageAlt: "digital marketing strategy social media growth" },
-              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/woman-secretary-office-pushes-trolley-filled-with-paperwork_482257-130645.jpg", imageAlt: "digital marketing strategy social media growth" }
+              title: "Marketing & Scaling",              description: "Advanced marketing techniques to grow revenue and automate sales. Learn proven tactics used by top-performing stores.",              phoneOne: { imageSrc: "http://img.b2bpic.net/free-photo/woman-secretary-office-pushes-trolley-filled-with-paperwork_482257-130645.jpg?_wi=1", imageAlt: "digital marketing strategy social media growth" },
+              phoneTwo: { imageSrc: "http://img.b2bpic.net/free-photo/woman-secretary-office-pushes-trolley-filled-with-paperwork_482257-130645.jpg?_wi=2", imageAlt: "digital marketing strategy social media growth" }
             }
           ]}
           showStepNumbers={true}
